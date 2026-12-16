@@ -2,6 +2,8 @@
 
 Neovim plugin providing syntax highlighting and editor support for [SudoLang](https://github.com/paralleldrive/sudolang), a programming language designed for AI collaboration.
 
+This has been forked from [https://github.com/brunoti/sudolang.nvim](https://github.com/brunoti/sudolang.nvim) which seems unmaintained and has few syntax errors preventing it to work properly.
+
 ## Features
 
 - 🎨 Comprehensive syntax highlighting for `.sudo`, `.sudo.md`, and `.mdc` files
